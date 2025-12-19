@@ -1,0 +1,22 @@
+{
+  "name": "parallax-scrolling-website",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "astro": "^4.0.0",
+    "rellax": "^1.12.1",
+    "gsap": "^3.12.5",
+    "scrollreveal": "^4.0.9"
+  },
+  "devDependencies": {
+    "@types/scrollreveal": "^0.0.11"
+  }
+}
+
